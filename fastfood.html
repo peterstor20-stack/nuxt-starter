@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destord Fast Food</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #2d0f05;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+            padding: 0.5rem;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav li {
+            margin: 0 1rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        .hero {
+            background-image: url('download(1).jpg');
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .hero h1 {
+            font-size: 3rem;
+        }
+        .menu {
+            padding: 2rem;
+            text-align: center;
+        }
+        .menu h2 {
+            margin-bottom: 2rem;
+        }
+        .menu-items {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .menu-item {
+            background-color: white;
+            margin: 1rem;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 250px;
+        }
+        .menu-item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+        .menu-item h3 {
+            margin: 0.5rem 0;
+        }
+        .menu-item p {
+            margin: 0.5rem 0;
+        }
+        button {
+            background-color: #ff4500;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: z#e03e00;
+        }
+        .about, .contact {
+            padding: 2rem;
+            background-color: white;
+            margin: 2rem 0;
+        }
+        .about h2, .contact h2 {
+            text-align: center;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+        @media (max-width: 768px) {
+            .menu-items {
+                flex-direction: column;
+                align-items: center;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Destord Fast Food</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <section id="home" class="hero">
+        <h1>Welcome to Destord!</h1>
+    </section>
+    <section id="menu" class="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-items">
+            <div class="menu-item">
+                <img src="1.jpg" alt="Burger">
+                <h3>Classic Burger</h3>
+                <p>$5.99</p>
+                <button onclick="orderItem('Classic Burger')">Order Now</button>
+            </div>
+            <div class="menu-item">
+                <img src="44077.jpg" alt="Pizza">
+                <h3>Margherita Pizza</h3>
+                <p>$8.99</p>
+                <button onclick="orderItem('Margherita Pizza')">Order Now</button>
+            </div>
+            <div class="menu-item">
+                <img src="0147dd.jpg" alt="Fries">
+                <h3>French Fries</h3>
+                <p>$2.99</p>
+                <button onclick="orderItem('French Fries')">Order Now</button>
+            </div>
+            <div class="menu-item">
+                <img src="french.jpg" alt="Chicken Nuggets">
+                <h3>Chicken Nuggets</h3>
+                <p>$4.99</p>
+                <button onclick="orderItem('Chicken Nuggets')">Order Now</button>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>Destord is your go-to fast food spot for delicious, quick meals. We use fresh ingredients to serve you the best food in town.</p>
+    </section>
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>Email: peterstor20@gmail.com</p>
+        <p>Phone: (234) 8025841918</p>
+    </section>
+    <footer>
+        <p>&copy; 2023 Destord Fast Food. All rights reserved.</p>
+    </footer>
+    <script>
+        function orderItem(item) {
+            alert(`You have ordered: ${item}`);
+        }
+    </script>
+</body>
+</html>

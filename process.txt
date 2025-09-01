@@ -1,0 +1,10 @@
+Created a complete web page for a fast food company in [`fastfood.html`](fastfood.html). The page includes:
+
+- Header with company name and navigation menu
+- Hero section with background image
+- Menu section featuring 4 items with images from your workspace, prices, and order buttons
+- About and contact sections
+- Responsive CSS styling
+- Basic JavaScript for order button alerts
+
+The page has been tested and opens successfully in the browser.
